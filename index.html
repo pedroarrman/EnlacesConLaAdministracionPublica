@@ -55,6 +55,14 @@
     .btn-tramite:hover {
       background-color: rgba(55, 53, 47, 0.08);
     }
+
+    .share-whatsapp {
+      display: inline-block;
+      margin-top: 1.5em;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
   </style>
 </head>
 <body>
@@ -64,7 +72,7 @@
     </header>
 
     <div class="page-body">
-      <p class="intro">Para facilitar la vida de nuestros vecinos, el ayuntamiento ha creado un enlace a los trámites que más demandan los ciudadanos para que el proceso sea lo más sencillo posible.</p>
+      <p class="intro">Haz clic en el enlace que necesites según cada trámite:</p>
 
       <div class="tramite-item">
         <span>➨</span>
@@ -104,18 +112,6 @@
 
       <div class="tramite-item">
         <span>➨</span>
-        <a class="btn-tramite" data-tramite="Carnet_Joven_Transporte" href="https://www.jccm.es/tramitesygestiones/obtencion-de-carnes-de-juventud" target="_blank" rel="noopener">Pincha aquí</a>
-        <span>para renovar tu CARNET JÓVEN DE TRANSPORTE</span>
-      </div>
-
-      <div class="tramite-item">
-        <span>➨</span>
-        <a class="btn-tramite" data-tramite="Carpeta_Ciudadana" href="https://pasarela.clave.gob.es/Proxy2/ServiceProvider" target="_blank" rel="noopener">Pincha aquí</a>
-        <span>para acceder a tu CARPETA CIUDADANA</span>
-      </div>
-
-      <div class="tramite-item">
-        <span>➨</span>
         <a class="btn-tramite" data-tramite="Cita_Previa_Pensiones_INSS" href="https://w6.seg-social.es/ProsaInternetAnonimo/OnlineAccess?ARQ.SPM.ACTION=LOGIN&ARQ.SPM.APPTYPE=SERVICE&ARQ.IDAPP=CPMSWACS&ORGANISMO=I" target="_blank" rel="noopener">Pincha aquí</a>
         <span>para Obtener cita previa para pensiones y otras prestaciones (INSS). Sin certificado</span>
       </div>
@@ -134,10 +130,12 @@
     </div>
   </article>
 
+  <a class="share-whatsapp" data-tramite="Compartir_WhatsApp" href="whatsapp://send?text=https://pedroarrman.github.io/EnlacesConLaAdministracionPublica/" data-action="share/whatsapp/share">&#128242; Si pinchas aquí estarás compartiendo esta página en WhatsApp</a>
+
   <script>
     const TRACKER_URL = "https://script.google.com/macros/s/AKfycbwueBzz-r7pjVSKixu8CWf9ys_WTm5FXDMO2Wp58RvXTquT88BBB2jpiMahbrt0hwA/exec";
 
-    document.querySelectorAll("a.btn-tramite[data-tramite]").forEach((enlace) => {
+    document.querySelectorAll("a[data-tramite]").forEach((enlace) => {
       enlace.addEventListener("click", () => {
         const nombre = enlace.getAttribute("data-tramite");
         const url = enlace.getAttribute("href");
