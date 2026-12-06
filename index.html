@@ -1,68 +1,139 @@
-/* ================================================================= */
-/* Hoja de Estilos CSS sintetizada basada en la exportación de Notion */
-/* ================================================================= */
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enlaces con la Administración Pública</title>
+  <style>
+    /* Estilos base estilo Notion */
+    * {
+      box-sizing: border-box;
+    }
 
-/* Reseteo básico y ajustes generales */
-html {
-  -webkit-print-color-adjust: exact;
-  box-sizing: border-box;
-}
+    body {
+      margin: 2em auto;
+      padding: 0 1.2rem;
+      max-width: 900px;
+      color: rgb(55, 53, 47);
+      line-height: 1.6;
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, Arial, sans-serif;
+    }
 
-*, *:before, *:after {
-  box-sizing: inherit;
-  -webkit-print-color-adjust: exact;
-}
+    .page-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-top: 0;
+      margin-bottom: 0.75em;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+    }
 
-html, body {
-  margin: 0;
-  padding: 0;
-}
+    .intro {
+      margin-bottom: 2em;
+    }
 
-body {
-  margin: 2em auto;
-  max-width: 900px;
-  color: rgb(55, 53, 47);
-  line-height: 1.5;
-  white-space: pre-wrap;
-  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol";
-}
+    .tramite-item {
+      margin: 1em 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
 
-/* Tipografía y Textos */
-h1, h2, h3 {
-  letter-spacing: -0.01em;
-  line-height: 1.2;
-  font-weight: 600;
-  margin-top: 1.875rem;
-  margin-bottom: 0;
-}
+    /* Estilo de botón limpio sobre el propio enlace <a> */
+    .btn-tramite {
+      display: inline-block;
+      padding: 4px 12px;
+      background-color: rgb(247, 246, 243);
+      border: 1px solid rgba(55, 53, 47, 0.2);
+      border-radius: 4px;
+      color: rgb(55, 53, 47);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: background-color 0.15s ease;
+    }
 
-.page-title {
-  font-size: 2.5rem;
-  font-weight: 700;
-  margin-top: 0;
-  margin-bottom: 0.75em;
-}
+    .btn-tramite:hover {
+      background-color: rgba(55, 53, 47, 0.08);
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <h1 class="page-title">Enlaces con la Administración Pública</h1>
+    </header>
 
-p {
-  margin-top: 0.5em;
-  margin-bottom: 0.5em;
-}
+    <div class="page-body">
+      <p class="intro">Para facilitar la vida de nuestros vecinos, el ayuntamiento ha creado un enlace a los trámites que más demandan los ciudadanos para que el proceso sea lo más sencillo posible.</p>
 
-.page-description {
-  margin-bottom: 2em;
-}
+      <div class="tramite-item">
+        <span>➨</span>
+        <a class="btn-tramite" href="https://script.google.com/macros/s/AKfycbwueBzz-r7pjVSKixu8CWf9ys_WTm5FXDMO2Wp58RvXTquT88BBB2jpiMahbrt0hwA/exec?nombre=Garantia_Juvenil&url=https%3A%2F%2Fwww.sepe.es%2FHomeSepe%2FPersonas%2Fencontrar-trabajo%2FGarantia-Juvenil.html" target="_blank" rel="noopener">Pincha aquí</a>
+        <span>para inscribirte en el FONDO DE GARANTÍA JUVENIL</span>
+      </div>
 
-/* Estilos de Enlaces */
-a, a:visited {
-  color: inherit;
-  text-decoration: underline;
-}
+      <div class="tramite-item">
+        <span>➨</span>
+        <a class="btn-tramite" href="https://script.google.com/macros/s/AKfycbwueBzz-r7pjVSKixu8CWf9ys_WTm5FXDMO2Wp58RvXTquT88BBB2jpiMahbrt0hwA/exec?nombre=Oficina_Virtual_CLM&url=https%3A%2F%2Fe-empleo.jccm.es%2FOVI%2Fjsp%2Findex.jsp" target="_blank" rel="noopener">Pincha aquí</a>
+        <span>para entrar a la OFICINA VIRTUAL CLM</span>
+      </div>
 
-/* Estructura de la página */
-.page {
-  padding: 0 1rem;
-}
+      <div class="tramite-item">
+        <span>➨</span>
+        <a class="btn-tramite" href="https://script.google.com/macros/s/AKfycbwueBzz-r7pjVSKixu8CWf9ys_WTm5FXDMO2Wp58RvXTquT88BBB2jpiMahbrt0hwA/exec?nombre=Vida_Laboral&url=https%3A%2F%2Fportal.seg-social.gob.es%2Fwps%2Fportal%2Fimportass%2Fimportass%2FCategorias%2FVida%2Blaboral%2Be%2Binformes%2FInformes%2Bsobre%2Btu%2Bsituacion%2Blaboral%2FInforme%2Bde%2Btu%2Bvida%2Blaboral" target="_blank" rel="noopener">Pincha aquí</a>
+        <span>para solicitar tu INFORME DE VIDA LABORAL</span>
+      </div>
 
-.page-body {
-  margin-top: 1em;
-}
+      <div class="tramite-item">
+        <span>➨</span>
+        <a class="btn-tramite" href="https://script.google.com/macros/s/AKfycbwueBzz-r7pjVSKixu8CWf9ys_WTm5FXDMO2Wp58RvXTquT88BBB2jpiMahbrt0hwA/exec?nombre=Renovacion_Demanda_Empleo&url=https%3A%2F%2Fe-empleo.jccm.es%2Frondin%2Fjsp%2Fdemandamanual%2Fdemanda.jsp" target="_blank" rel="noopener">Pincha aquí</a>
+        <span>para acceder a la renovación de DEMANDA DE EMPLEO</span>
+      </div>
+
+      <div class="tramite-item">
+        <span>➨</span>
+        <a class="btn-tramite" href="https://script.google.com/macros/s/AKfycbwueBzz-r7pjVSKixu8CWf9ys_WTm5FXDMO2Wp58RvXTquT88BBB2jpiMahbrt0hwA/exec?nombre=Certificado_Digital&url=https%3A%2F%2Fwww.sede.fnmt.gob.es%2Fcertificados%2Fpersona-fisica%2Fobtener-certificado-software%2Fsolicitar-certificado" target="_blank" rel="noopener">Pincha aquí</a>
+        <span>para solicitar tu CERTIFICADO DIGITAL</span>
+      </div>
+
+      <div class="tramite-item">
+        <span>➨</span>
+        <a class="btn-tramite" href="https://script.google.com/macros/s/AKfycbwueBzz-r7pjVSKixu8CWf9ys_WTm5FXDMO2Wp58RvXTquT88BBB2jpiMahbrt0hwA/exec?nombre=Certificado_Prestaciones_SEPE&url=https%3A%2F%2Fsede.sepe.gob.es%2FDServiciosPrestanetWEB%2FTipoDatosContrasteAction.do" target="_blank" rel="noopener">Pincha aquí</a>
+        <span>para solicitar tu CERTIFICADO DE PRESTACIONES, IRPF (SEPE)</span>
+      </div>
+
+      <div class="tramite-item">
+        <span>➨</span>
+        <a class="btn-tramite" href="https://script.google.com/macros/s/AKfycbwueBzz-r7pjVSKixu8CWf9ys_WTm5FXDMO2Wp58RvXTquT88BBB2jpiMahbrt0hwA/exec?nombre=Carnet_Joven_Transporte&url=https%3A%2F%2Fwww.jccm.es%2Ftramitesygestiones%2Fobtencion-de-carnes-de-juventud" target="_blank" rel="noopener">Pincha aquí</a>
+        <span>para renovar tu CARNET JÓVEN DE TRANSPORTE</span>
+      </div>
+
+      <div class="tramite-item">
+        <span>➨</span>
+        <a class="btn-tramite" href="https://script.google.com/macros/s/AKfycbwueBzz-r7pjVSKixu8CWf9ys_WTm5FXDMO2Wp58RvXTquT88BBB2jpiMahbrt0hwA/exec?nombre=Carpeta_Ciudadana&url=https%3A%2F%2Fpasarela.clave.gob.es%2FProxy2%2FServiceProvider" target="_blank" rel="noopener">Pincha aquí</a>
+        <span>para acceder a tu CARPETA CIUDADANA</span>
+      </div>
+
+      <div class="tramite-item">
+        <span>➨</span>
+        <a class="btn-tramite" href="https://script.google.com/macros/s/AKfycbwueBzz-r7pjVSKixu8CWf9ys_WTm5FXDMO2Wp58RvXTquT88BBB2jpiMahbrt0hwA/exec?nombre=Cita_Previa_Pensiones_INSS&url=https%3A%2F%2Fw6.seg-social.es%2FProsaInternetAnonimo%2FOnlineAccess%3FARQ.SPM.ACTION%3DLOGIN%26ARQ.SPM.APPTYPE%3DSERVICE%26ARQ.IDAPP%3DCPMSWACS%26ORGANISMO%3DI" target="_blank" rel="noopener">Pincha aquí</a>
+        <span>para Obtener cita previa para pensiones y otras prestaciones (INSS). Sin certificado</span>
+      </div>
+
+      <div class="tramite-item">
+        <span>➨</span>
+        <a class="btn-tramite" href="https://script.google.com/macros/s/AKfycbwueBzz-r7pjVSKixu8CWf9ys_WTm5FXDMO2Wp58RvXTquT88BBB2jpiMahbrt0hwA/exec?nombre=Activar_Clave&url=https%3A%2F%2Fsede.seg-social.gob.es%2Fwps%2Fportal%2Fsede%2Fsede%2FInicio%2FClaveIdElectronica" target="_blank" rel="noopener">Pincha aquí</a>
+        <span>para activar su usuario Cl@ve</span>
+      </div>
+
+      <div class="tramite-item">
+        <span>➨</span>
+        <a class="btn-tramite" href="https://script.google.com/macros/s/AKfycbwueBzz-r7pjVSKixu8CWf9ys_WTm5FXDMO2Wp58RvXTquT88BBB2jpiMahbrt0hwA/exec?nombre=Seguridad_Social&url=https%3A%2F%2Fsede-tu.seg-social.gob.es%2Fwps%2Fportal%2FtussR%2Ftuss%2FLogin%2F!ut%2Fp%2Fz1%2F04_Sj9CPykssy0xPLMnMz0vMAfIjo8zi_QwdXQ09gg0C3EO8nA0CPbzMQr2dPQ2NAk31wwkpiAJKG-AAjgZA_VFgJThMCDYzgyrAY0ZBboRBpqOiIgCNEBoU%2Fdz%2Fd5%2FL2dBISEvZ0FBIS9nQSEh%2F" target="_blank" rel="noopener">Pincha aquí</a>
+        <span>para Acceder a la SEGURIDAD SOCIAL</span>
+      </div>
+    </div>
+  </article>
+</body>
+</html>
